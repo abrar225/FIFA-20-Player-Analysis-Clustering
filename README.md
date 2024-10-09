@@ -98,21 +98,4 @@ Wondering how much a custom-designed player would cost?
 ---
 
 *Developed with ❤️ for the intersection of Football and Data Science.*
-- [2025-01-01T11:03:32] docs(readme): improve documentation notes and usage guidelines
-- [2025-01-01T22:15:21] style: enhance README formatting and badge definitions
-- [2025-01-08T12:21:31] style: enhance README formatting and badge definitions
-- [2025-03-12T11:00:29] docs(readme): improve documentation notes and usage guidelines
-- [2025-05-08T11:58:43] style: enhance README formatting and badge definitions
-- [2025-05-18T16:24:40] docs(readme): improve documentation notes and usage guidelines
-- [2025-06-05T22:14:24] docs(readme): improve documentation notes and usage guidelines
-- [2025-07-01T18:02:44] docs(readme): improve documentation notes and usage guidelines
-- [2025-08-14T11:40:22] docs(readme): improve documentation notes and usage guidelines
-- [2025-08-20T20:46:36] style: enhance README formatting and badge definitions
-- [2025-09-01T19:02:30] docs(readme): improve documentation notes and usage guidelines
-- [2025-09-10T09:42:32] docs(readme): improve documentation notes and usage guidelines
-- [2025-11-13T21:42:23] docs(readme): improve documentation notes and usage guidelines
-- [2025-12-22T18:59:06] docs(readme): improve documentation notes and usage guidelines
-- [2025-12-31T17:24:57] style: enhance README formatting and badge definitions
-- [2026-03-30T14:42:00] style: enhance README formatting and badge definitions
-- [2026-06-03T09:41:51] style: enhance README formatting and badge definitions
-- [2026-07-31T19:36:36] docs(readme): improve documentation notes and usage guidelines
+<!-- [2024-10-09T11:36:59] docs(readme): update project documentation and overview -->
