@@ -99,3 +99,4 @@ Wondering how much a custom-designed player would cost?
 
 *Developed with ❤️ for the intersection of Football and Data Science.*
 - [2025-01-01T11:03:32] docs(readme): improve documentation notes and usage guidelines
+- [2025-01-01T22:15:21] style: enhance README formatting and badge definitions
