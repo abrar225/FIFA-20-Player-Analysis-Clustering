@@ -1,16 +1,1 @@
-- [2025-02-19T16:38:25] refactor: clean up internal module structure and comments
-- [2025-03-24T15:28:45] chore: update contribution activity and project metrics
-- [2025-05-19T19:31:43] refactor: clean up internal module structure and comments
-- [2025-06-13T15:11:18] chore: update contribution activity and project metrics
-- [2025-08-20T22:03:36] chore: update contribution activity and project metrics
-- [2025-09-03T10:47:05] refactor: clean up internal module structure and comments
-- [2025-09-15T21:26:10] refactor: clean up internal module structure and comments
-- [2025-11-10T12:12:45] refactor: clean up internal module structure and comments
-- [2025-12-18T10:45:31] refactor: clean up internal module structure and comments
-- [2025-12-22T17:23:23] chore: update contribution activity and project metrics
-- [2026-01-30T09:28:55] chore: update contribution activity and project metrics
-- [2026-02-12T18:17:25] refactor: clean up internal module structure and comments
-- [2026-03-13T10:44:39] refactor: clean up internal module structure and comments
-- [2026-04-09T20:26:53] refactor: clean up internal module structure and comments
-- [2026-05-27T10:12:51] chore: update contribution activity and project metrics
-- [2026-06-23T16:11:53] refactor: clean up internal module structure and comments
+<!-- [2025-01-08T09:06:45] refactor: optimize internal helper structures -->
