@@ -1,0 +1,1 @@
+- [2025-03-07T22:03:36] docs(architecture): clarify module design and system layout
