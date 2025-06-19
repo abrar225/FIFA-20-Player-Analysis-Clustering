@@ -11,3 +11,4 @@
 - [2026-07-10T09:37:03] docs: update local setup and development workflow steps
 <!-- [2025-03-05T11:28:16] docs: refine local setup instructions -->
 <!-- [2025-05-02T12:49:51] docs: refine local setup instructions -->
+<!-- [2025-06-19T21:23:00] docs: refine local setup instructions -->
