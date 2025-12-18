@@ -6,3 +6,4 @@
 - [2025-09-03T10:47:05] refactor: clean up internal module structure and comments
 - [2025-09-15T21:26:10] refactor: clean up internal module structure and comments
 - [2025-11-10T12:12:45] refactor: clean up internal module structure and comments
+- [2025-12-18T10:45:31] refactor: clean up internal module structure and comments
