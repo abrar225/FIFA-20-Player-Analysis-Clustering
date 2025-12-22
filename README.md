@@ -111,3 +111,4 @@ Wondering how much a custom-designed player would cost?
 - [2025-09-01T19:02:30] docs(readme): improve documentation notes and usage guidelines
 - [2025-09-10T09:42:32] docs(readme): improve documentation notes and usage guidelines
 - [2025-11-13T21:42:23] docs(readme): improve documentation notes and usage guidelines
+- [2025-12-22T18:59:06] docs(readme): improve documentation notes and usage guidelines
