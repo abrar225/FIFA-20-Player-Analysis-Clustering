@@ -108,3 +108,4 @@ Wondering how much a custom-designed player would cost?
 <!-- [2025-10-02T19:02:59] style: improve formatting and badge alignment -->
 <!-- [2026-01-08T09:35:41] docs(readme): update project documentation and overview -->
 <!-- [2026-01-16T09:57:19] style: improve formatting and badge alignment -->
+<!-- [2026-01-16T19:40:28] docs(readme): update project documentation and overview -->
