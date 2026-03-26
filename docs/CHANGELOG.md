@@ -12,3 +12,4 @@
 - [2025-12-03T19:05:34] fix: resolve minor edge cases in configuration parsing
 - [2025-12-18T18:58:49] docs(changelog): update release notes and revision log
 - [2026-02-20T10:45:29] docs(changelog): update release notes and revision log
+- [2026-03-26T11:47:51] fix: resolve minor edge cases in configuration parsing
