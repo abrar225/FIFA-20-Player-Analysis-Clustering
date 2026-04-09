@@ -8,3 +8,4 @@
 <!-- [2025-12-05T13:47:51] docs(changelog): update version release notes -->
 <!-- [2026-03-26T14:21:36] fix: minor edge case handling in config parser -->
 <!-- [2026-03-27T09:13:20] fix: minor edge case handling in config parser -->
+<!-- [2026-04-09T12:31:06] fix: minor edge case handling in config parser -->
