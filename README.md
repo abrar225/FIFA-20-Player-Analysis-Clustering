@@ -114,3 +114,4 @@ Wondering how much a custom-designed player would cost?
 - [2025-12-22T18:59:06] docs(readme): improve documentation notes and usage guidelines
 - [2025-12-31T17:24:57] style: enhance README formatting and badge definitions
 - [2026-03-30T14:42:00] style: enhance README formatting and badge definitions
+- [2026-06-03T09:41:51] style: enhance README formatting and badge definitions
