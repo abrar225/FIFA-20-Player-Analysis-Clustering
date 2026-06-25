@@ -4,3 +4,4 @@
 - [2025-07-09T11:29:46] docs(architecture): clarify module design and system layout
 - [2025-07-18T14:48:48] docs(architecture): clarify module design and system layout
 - [2025-10-06T11:19:48] docs(architecture): clarify module design and system layout
+- [2026-06-25T15:26:49] docs(architecture): clarify module design and system layout
