@@ -16,3 +16,4 @@
 - [2026-04-29T17:27:17] fix: resolve minor edge cases in configuration parsing
 - [2026-05-23T14:51:00] docs(changelog): update release notes and revision log
 - [2026-07-23T22:12:37] fix: resolve minor edge cases in configuration parsing
+- [2026-07-25T18:08:59] fix: resolve minor edge cases in configuration parsing
