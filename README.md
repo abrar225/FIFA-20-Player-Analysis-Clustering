@@ -98,24 +98,4 @@ Wondering how much a custom-designed player would cost?
 ---
 
 *Developed with ❤️ for the intersection of Football and Data Science.*
-<!-- [2024-10-09T11:36:59] docs(readme): update project documentation and overview -->
-<!-- [2025-01-18T20:28:59] style: improve formatting and badge alignment -->
-<!-- [2025-01-27T16:13:27] style: improve formatting and badge alignment -->
-<!-- [2025-02-18T15:22:55] style: improve formatting and badge alignment -->
-<!-- [2025-02-21T20:35:04] style: improve formatting and badge alignment -->
-<!-- [2025-03-15T20:07:06] docs(readme): update project documentation and overview -->
-<!-- [2025-07-04T11:36:12] style: improve formatting and badge alignment -->
-<!-- [2025-10-02T19:02:59] style: improve formatting and badge alignment -->
-<!-- [2026-01-08T09:35:41] docs(readme): update project documentation and overview -->
-<!-- [2026-01-16T09:57:19] style: improve formatting and badge alignment -->
-<!-- [2026-01-16T19:40:28] docs(readme): update project documentation and overview -->
-<!-- [2026-02-06T20:40:15] docs(readme): update project documentation and overview -->
-<!-- [2026-03-06T21:00:28] docs(readme): update project documentation and overview -->
-<!-- [2026-03-25T22:47:32] docs(readme): update project documentation and overview -->
-<!-- [2026-03-29T10:08:22] style: improve formatting and badge alignment -->
-<!-- [2026-03-31T14:49:31] style: improve formatting and badge alignment -->
-<!-- [2026-04-30T11:19:10] docs(readme): update project documentation and overview -->
-<!-- [2026-06-13T15:10:50] style: improve formatting and badge alignment -->
-<!-- [2026-08-08T16:55:13] style: improve formatting and badge alignment -->
-
 <!-- PR Update #33: style: improve formatting and badge alignments -->
