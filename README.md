@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="FIFA 20 Analytics · Compare player profiles with clustering and PCA.">
+
+[Notebook](FIFA20-done.ipynb) · [Dashboard](app.py) · [Dataset](players_20.csv)
+
 # ⚽ FIFA 20 Analytics & Predictor Engine
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
