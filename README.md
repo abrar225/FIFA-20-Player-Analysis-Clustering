@@ -67,7 +67,7 @@ Wondering how much a custom-designed player would cost?
 1. **Clone the repository**:
    ```bash
    git clone https://github.com/abrar225/FIFA-20-Player-Analysis-Clustering.git
-   cd Fifa20
+   cd FIFA-20-Player-Analysis-Clustering
    ```
 
 2. **Create a virtual environment (Recommended)**:
